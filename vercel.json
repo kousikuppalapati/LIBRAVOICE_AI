@@ -1,5 +1,8 @@
 {
   "framework": "vite",
+  "build": {
+    "env": { "VITE_API_BASE_URL": "https://libravoice-ai-api.onrender.com" }
+  },
   "installCommand": "npm ci --prefix frontend",
   "buildCommand": "npm run build --prefix frontend",
   "outputDirectory": "frontend/dist",

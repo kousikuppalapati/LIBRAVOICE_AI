@@ -1,0 +1,2603 @@
+[
+  {
+    "id": 25,
+    "title": "Artificial Intelligence: A Modern Approach",
+    "author": "Stuart Russell, Peter Norvig",
+    "isbn": "978-0134610993",
+    "branch": "AIML",
+    "category": "Artificial Intelligence",
+    "publisher": "Pearson",
+    "publication_year": 2020,
+    "description": "Definitive textbook on search, knowledge representation, probabilistic reasoning, planning, and AI agents.",
+    "total_copies": 6,
+    "available_copies": 3,
+    "issued_copies": 2,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-01, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 99,
+        "accession_number": "LV-AIML-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 100,
+        "accession_number": "LV-AIML-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 101,
+        "accession_number": "LV-AIML-0003",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 102,
+        "accession_number": "LV-AIML-0004",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 103,
+        "accession_number": "LV-AIML-0005",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 104,
+        "accession_number": "LV-AIML-0006",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Deep Learning",
+    "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
+    "isbn": "978-0262035613",
+    "branch": "AIML",
+    "category": "Deep Learning",
+    "publisher": "MIT Press",
+    "publication_year": 2016,
+    "description": "Comprehensive mathematical and conceptual foundation for deep feedforward, convolutional, and recurrent networks.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-02, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 105,
+        "accession_number": "LV-AIML-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 106,
+        "accession_number": "LV-AIML-0008",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 107,
+        "accession_number": "LV-AIML-0009",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 108,
+        "accession_number": "LV-AIML-0010",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Machine Learning",
+    "author": "Tom M. Mitchell",
+    "isbn": "978-0070428072",
+    "branch": "AIML",
+    "category": "Machine Learning",
+    "publisher": "McGraw-Hill",
+    "publication_year": 1997,
+    "description": "Classic introduction to decision trees, neural networks, Bayesian learning, and reinforcement learning.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "3rd Floor, Shelf S-05, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 116,
+        "accession_number": "LV-AIML-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 117,
+        "accession_number": "LV-AIML-0019",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 118,
+        "accession_number": "LV-AIML-0020",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Pattern Recognition and Machine Learning",
+    "author": "Christopher M. Bishop",
+    "isbn": "978-0387310732",
+    "branch": "AIML",
+    "category": "Pattern Recognition",
+    "publisher": "Springer",
+    "publication_year": 2006,
+    "description": "Covers Bayesian probability, graphical models, kernel methods, and mixture models for pattern recognition.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "3rd Floor, Shelf S-03, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 109,
+        "accession_number": "LV-AIML-0011",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 110,
+        "accession_number": "LV-AIML-0012",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 111,
+        "accession_number": "LV-AIML-0013",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Reinforcement Learning: An Introduction",
+    "author": "Richard S. Sutton, Andrew G. Barto",
+    "isbn": "978-0262039246",
+    "branch": "AIML",
+    "category": "Reinforcement Learning",
+    "publisher": "MIT Press",
+    "publication_year": 2018,
+    "description": "Foundational text on Markov decision processes, temporal-difference learning, and policy gradient methods.",
+    "total_copies": 2,
+    "available_copies": 0,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-06, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 119,
+        "accession_number": "LV-AIML-0021",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 120,
+        "accession_number": "LV-AIML-0022",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Speech and Language Processing",
+    "author": "Daniel Jurafsky, James H. Martin",
+    "isbn": "978-0131873216",
+    "branch": "AIML",
+    "category": "Natural Language Processing",
+    "publisher": "Pearson",
+    "publication_year": 2024,
+    "description": "Covers language models, transformers, syntactic parsing, semantics, and dialogue systems.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-04, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 112,
+        "accession_number": "LV-AIML-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 113,
+        "accession_number": "LV-AIML-0015",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 114,
+        "accession_number": "LV-AIML-0016",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      },
+      {
+        "copy_id": 115,
+        "accession_number": "LV-AIML-0017",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "AI & Machine Learning"
+      }
+    ]
+  },
+  {
+    "id": 1,
+    "title": "Building Materials",
+    "author": "S. K. Duggal",
+    "isbn": "978-8122433791",
+    "branch": "CIVIL",
+    "category": "Construction Materials",
+    "publisher": "New Age International",
+    "publication_year": 2019,
+    "description": "Comprehensive textbook covering stones, bricks, cement, concrete, timber, and modern construction materials.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-01, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 1,
+        "accession_number": "LV-CIVIL-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 2,
+        "accession_number": "LV-CIVIL-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 3,
+        "accession_number": "LV-CIVIL-0003",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 4,
+        "accession_number": "LV-CIVIL-0004",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Fluid Mechanics",
+    "author": "Frank M. White",
+    "isbn": "978-1260258318",
+    "branch": "CIVIL",
+    "category": "Hydraulics & Fluid Mechanics",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2021,
+    "description": "Covers fluid statics, integral and differential flow analysis, dimensional analysis, and pipe flow.",
+    "total_copies": 3,
+    "available_copies": 0,
+    "issued_copies": 2,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-05, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 17,
+        "accession_number": "LV-CIVIL-0017",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 18,
+        "accession_number": "LV-CIVIL-0018",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 19,
+        "accession_number": "LV-CIVIL-0019",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-05",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Soil Mechanics and Foundations",
+    "author": "B. C. Punmia, Ashok Kumar Jain, Arun Kumar Jain",
+    "isbn": "978-8170087915",
+    "branch": "CIVIL",
+    "category": "Geotechnical Engineering",
+    "publisher": "Laxmi Publications",
+    "publication_year": 2017,
+    "description": "Covers soil classification, permeability, shear strength, consolidation, and foundation design principles.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-06, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 20,
+        "accession_number": "LV-CIVIL-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 21,
+        "accession_number": "LV-CIVIL-0021",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 22,
+        "accession_number": "LV-CIVIL-0022",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 23,
+        "accession_number": "LV-CIVIL-0023",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 24,
+        "accession_number": "LV-CIVIL-0024",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-03",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Strength of Materials",
+    "author": "R. K. Bansal",
+    "isbn": "978-8131808146",
+    "branch": "CIVIL",
+    "category": "Solid Mechanics",
+    "publisher": "Laxmi Publications",
+    "publication_year": 2018,
+    "description": "Covers stress, strain, bending moments, torsion, and deflection of beams for civil and structural engineering.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 2,
+    "reserved_copies": 0,
+    "shelf_location": "1st Floor, Shelf S-02, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 5,
+        "accession_number": "LV-CIVIL-0005",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 6,
+        "accession_number": "LV-CIVIL-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 7,
+        "accession_number": "LV-CIVIL-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 8,
+        "accession_number": "LV-CIVIL-0008",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 9,
+        "accession_number": "LV-CIVIL-0009",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Structural Analysis",
+    "author": "R. C. Hibbeler",
+    "isbn": "978-0134610672",
+    "branch": "CIVIL",
+    "category": "Structural Engineering",
+    "publisher": "Pearson",
+    "publication_year": 2017,
+    "description": "Presents classical and matrix methods for analyzing statically determinate and indeterminate structures.",
+    "total_copies": 3,
+    "available_copies": 1,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-03, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 10,
+        "accession_number": "LV-CIVIL-0010",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 11,
+        "accession_number": "LV-CIVIL-0011",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 12,
+        "accession_number": "LV-CIVIL-0012",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Surveying (Vol. 1)",
+    "author": "B. C. Punmia, Ashok Kumar Jain, Arun Kumar Jain",
+    "isbn": "978-8170088530",
+    "branch": "CIVIL",
+    "category": "Geomatics & Surveying",
+    "publisher": "Laxmi Publications",
+    "publication_year": 2016,
+    "description": "Fundamental principles of chain surveying, compass surveying, leveling, and theodolite traversing.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "1st Floor, Shelf S-04, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 13,
+        "accession_number": "LV-CIVIL-0013",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 14,
+        "accession_number": "LV-CIVIL-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 15,
+        "accession_number": "LV-CIVIL-0015",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      },
+      {
+        "copy_id": 16,
+        "accession_number": "LV-CIVIL-0016",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Civil Engineering"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Data Mining: Concepts and Techniques",
+    "author": "Jiawei Han, Jian Pei, Hanghang Tong",
+    "isbn": "978-0128117606",
+    "branch": "DS",
+    "category": "Data Mining",
+    "publisher": "Morgan Kaufmann",
+    "publication_year": 2022,
+    "description": "Covers data preprocessing, frequent pattern mining, classification, clustering, and outlier detection.",
+    "total_copies": 3,
+    "available_copies": 1,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-05, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 68,
+        "accession_number": "LV-DS-0019",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 69,
+        "accession_number": "LV-DS-0020",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 70,
+        "accession_number": "LV-DS-0021",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Data Science from Scratch",
+    "author": "Joel Grus",
+    "isbn": "978-1492041139",
+    "branch": "DS",
+    "category": "Data Science",
+    "publisher": "O'Reilly Media",
+    "publication_year": 2019,
+    "description": "Teaches core data science algorithms, statistics, and linear algebra from first principles in Python.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-02, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 56,
+        "accession_number": "LV-DS-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 57,
+        "accession_number": "LV-DS-0008",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 58,
+        "accession_number": "LV-DS-0009",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 59,
+        "accession_number": "LV-DS-0010",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
+    "author": "Aurelien Geron",
+    "isbn": "978-1098125974",
+    "branch": "DS",
+    "category": "Machine Learning",
+    "publisher": "O'Reilly Media",
+    "publication_year": 2022,
+    "description": "End-to-end machine learning projects covering regression, classification, ensembles, and neural networks.",
+    "total_copies": 5,
+    "available_copies": 2,
+    "issued_copies": 2,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-03, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 60,
+        "accession_number": "LV-DS-0011",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 61,
+        "accession_number": "LV-DS-0012",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 62,
+        "accession_number": "LV-DS-0013",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 63,
+        "accession_number": "LV-DS-0014",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 64,
+        "accession_number": "LV-DS-0015",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Practical Statistics for Data Scientists",
+    "author": "Peter Bruce, Andrew Bruce, Peter Gedeck",
+    "isbn": "978-1492072942",
+    "branch": "DS",
+    "category": "Statistics",
+    "publisher": "O'Reilly Media",
+    "publication_year": 2020,
+    "description": "Essential statistical concepts for data science including sampling, hypothesis testing, and regression.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "2nd Floor, Shelf S-04, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 65,
+        "accession_number": "LV-DS-0016",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 66,
+        "accession_number": "LV-DS-0017",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 67,
+        "accession_number": "LV-DS-0018",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Python Programming: An Introduction to Computer Science",
+    "author": "John M. Zelle",
+    "isbn": "978-1590282755",
+    "branch": "DS",
+    "category": "Python Programming",
+    "publisher": "Franklin, Beedle & Associates",
+    "publication_year": 2016,
+    "description": "Clear introduction to problem solving, algorithms, data structures, and Python programming.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "2nd Floor, Shelf S-06, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 71,
+        "accession_number": "LV-DS-0022",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 72,
+        "accession_number": "LV-DS-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 73,
+        "accession_number": "LV-DS-0024",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 74,
+        "accession_number": "LV-DS-0025",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Python for Data Analysis",
+    "author": "Wes McKinney",
+    "isbn": "978-1098104030",
+    "branch": "DS",
+    "category": "Python Programming",
+    "publisher": "O'Reilly Media",
+    "publication_year": 2022,
+    "description": "Practical guide to data wrangling, cleaning, and analysis using pandas, NumPy, and Jupyter.",
+    "total_copies": 6,
+    "available_copies": 4,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-01, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 50,
+        "accession_number": "LV-DS-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 51,
+        "accession_number": "LV-DS-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 52,
+        "accession_number": "LV-DS-0003",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 53,
+        "accession_number": "LV-DS-0004",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 54,
+        "accession_number": "LV-DS-0005",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      },
+      {
+        "copy_id": 55,
+        "accession_number": "LV-DS-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Data Science & Analytics"
+      }
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Communication Systems",
+    "author": "Simon Haykin, Michael Moher",
+    "isbn": "978-0471697909",
+    "branch": "ECE",
+    "category": "Communication Engineering",
+    "publisher": "Wiley",
+    "publication_year": 2009,
+    "description": "Covers analog and digital modulation, random processes, noise analysis, and information theory.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "Ground Floor, Shelf S-04, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 183,
+        "accession_number": "LV-ECE-0015",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 184,
+        "accession_number": "LV-ECE-0016",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 185,
+        "accession_number": "LV-ECE-0017",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Digital Design",
+    "author": "M. Morris Mano, Michael D. Ciletti",
+    "isbn": "978-0134549897",
+    "branch": "ECE",
+    "category": "Digital Electronics",
+    "publisher": "Pearson",
+    "publication_year": 2017,
+    "description": "Covers Boolean algebra, combinational and sequential logic design, registers, counters, and Verilog HDL.",
+    "total_copies": 5,
+    "available_copies": 4,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "Ground Floor, Shelf S-02, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 174,
+        "accession_number": "LV-ECE-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 175,
+        "accession_number": "LV-ECE-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 176,
+        "accession_number": "LV-ECE-0008",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 177,
+        "accession_number": "LV-ECE-0009",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 178,
+        "accession_number": "LV-ECE-0010",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Electronic Devices and Circuit Theory",
+    "author": "Robert L. Boylestad, Louis Nashelsky",
+    "isbn": "978-0132622264",
+    "branch": "ECE",
+    "category": "Electronic Devices",
+    "publisher": "Pearson",
+    "publication_year": 2012,
+    "description": "Covers semiconductor diodes, BJTs, FETs, operational amplifiers, and small-signal amplifier circuits.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-01, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 169,
+        "accession_number": "LV-ECE-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 170,
+        "accession_number": "LV-ECE-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 171,
+        "accession_number": "LV-ECE-0003",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 172,
+        "accession_number": "LV-ECE-0004",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 173,
+        "accession_number": "LV-ECE-0005",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Microelectronic Circuits",
+    "author": "Adel S. Sedra, Kenneth C. Smith",
+    "isbn": "978-0190853464",
+    "branch": "ECE",
+    "category": "Analog & Digital VLSI",
+    "publisher": "Oxford University Press",
+    "publication_year": 2019,
+    "description": "Comprehensive reference on CMOS analog circuits, differential amplifiers, feedback, and digital logic.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "Ground Floor, Shelf S-06, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 190,
+        "accession_number": "LV-ECE-0022",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 191,
+        "accession_number": "LV-ECE-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 192,
+        "accession_number": "LV-ECE-0024",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 193,
+        "accession_number": "LV-ECE-0025",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Microprocessor Architecture, Programming, and Applications with the 8085",
+    "author": "Ramesh S. Gaonkar",
+    "isbn": "978-8187972884",
+    "branch": "ECE",
+    "category": "Microprocessors",
+    "publisher": "Penram International",
+    "publication_year": 2013,
+    "description": "Covers microprocessor architecture, assembly language programming, memory interfacing, and interrupts.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-05, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 186,
+        "accession_number": "LV-ECE-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 187,
+        "accession_number": "LV-ECE-0019",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 188,
+        "accession_number": "LV-ECE-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 189,
+        "accession_number": "LV-ECE-0021",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Signals and Systems",
+    "author": "Alan V. Oppenheim, Alan S. Willsky, S. Hamid Nawab",
+    "isbn": "978-0138147570",
+    "branch": "ECE",
+    "category": "Signal Processing",
+    "publisher": "Pearson",
+    "publication_year": 1996,
+    "description": "Foundational text on continuous-time and discrete-time signals, Fourier series, Laplace, and Z-transforms.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-03, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 179,
+        "accession_number": "LV-ECE-0011",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 180,
+        "accession_number": "LV-ECE-0012",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 181,
+        "accession_number": "LV-ECE-0013",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      },
+      {
+        "copy_id": 182,
+        "accession_number": "LV-ECE-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electronics & Communication"
+      }
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Control Systems Engineering",
+    "author": "Norman S. Nise",
+    "isbn": "978-1119474227",
+    "branch": "EEE",
+    "category": "Control Systems",
+    "publisher": "Wiley",
+    "publication_year": 2019,
+    "description": "Covers transfer functions, time-domain response, root locus, Bode plots, and state-space design.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 0,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-03, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 153,
+        "accession_number": "LV-EEE-0010",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 154,
+        "accession_number": "LV-EEE-0011",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 155,
+        "accession_number": "LV-EEE-0012",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 156,
+        "accession_number": "LV-EEE-0013",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Electrical Machinery",
+    "author": "P. S. Bimbhra",
+    "isbn": "978-8174091734",
+    "branch": "EEE",
+    "category": "Electrical Machines",
+    "publisher": "Khanna Publishers",
+    "publication_year": 2018,
+    "description": "Covers transformers, DC machines, synchronous machines, and induction motors in depth.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-01, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 144,
+        "accession_number": "LV-EEE-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 145,
+        "accession_number": "LV-EEE-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 146,
+        "accession_number": "LV-EEE-0003",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 147,
+        "accession_number": "LV-EEE-0004",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 148,
+        "accession_number": "LV-EEE-0005",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Fundamentals of Electric Circuits",
+    "author": "Charles K. Alexander, Matthew N. O. Sadiku",
+    "isbn": "978-1260226409",
+    "branch": "EEE",
+    "category": "Circuit Analysis",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2020,
+    "description": "Covers nodal and mesh analysis, circuit theorems, AC steady-state analysis, and Laplace transforms.",
+    "total_copies": 6,
+    "available_copies": 4,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-05, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 160,
+        "accession_number": "LV-EEE-0017",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 161,
+        "accession_number": "LV-EEE-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 162,
+        "accession_number": "LV-EEE-0019",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 163,
+        "accession_number": "LV-EEE-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 164,
+        "accession_number": "LV-EEE-0021",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 165,
+        "accession_number": "LV-EEE-0022",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Modern Power System Analysis",
+    "author": "D. P. Kothari, I. J. Nagrath",
+    "isbn": "978-9352600816",
+    "branch": "EEE",
+    "category": "Power Systems",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2011,
+    "description": "Covers economic dispatch, automatic generation control, optimal power flow, and HVDC transmission.",
+    "total_copies": 3,
+    "available_copies": 1,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "Ground Floor, Shelf S-06, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 166,
+        "accession_number": "LV-EEE-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 167,
+        "accession_number": "LV-EEE-0024",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 168,
+        "accession_number": "LV-EEE-0025",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-01",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Power Electronics: Circuits, Devices & Applications",
+    "author": "Muhammad H. Rashid",
+    "isbn": "978-0133125900",
+    "branch": "EEE",
+    "category": "Power Electronics",
+    "publisher": "Pearson",
+    "publication_year": 2013,
+    "description": "Covers rectifiers, DC-DC converters, inverters, motor drives, and power semiconductor switches.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "Ground Floor, Shelf S-04, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 157,
+        "accession_number": "LV-EEE-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 158,
+        "accession_number": "LV-EEE-0015",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 159,
+        "accession_number": "LV-EEE-0016",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-04",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Power System Analysis",
+    "author": "Hadi Saadat",
+    "isbn": "978-0984543861",
+    "branch": "EEE",
+    "category": "Power Systems",
+    "publisher": "PSA Publishing",
+    "publication_year": 2010,
+    "description": "Covers load flow analysis, symmetrical components, fault calculations, and power system stability.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 2,
+    "reserved_copies": 0,
+    "shelf_location": "Ground Floor, Shelf S-02, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 149,
+        "accession_number": "LV-EEE-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 150,
+        "accession_number": "LV-EEE-0007",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 151,
+        "accession_number": "LV-EEE-0008",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      },
+      {
+        "copy_id": 152,
+        "accession_number": "LV-EEE-0009",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-03",
+        "floor": "Ground Floor",
+        "department": "Electrical & Electronics"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Computer Networking: A Top-Down Approach",
+    "author": "James F. Kurose, Keith W. Ross",
+    "isbn": "978-0136681557",
+    "branch": "IT",
+    "category": "Computer Networks",
+    "publisher": "Pearson",
+    "publication_year": 2021,
+    "description": "Explores application, transport, network, and link layers using a modern top-down pedagogical approach.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-01, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 75,
+        "accession_number": "LV-IT-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 76,
+        "accession_number": "LV-IT-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 77,
+        "accession_number": "LV-IT-0003",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 78,
+        "accession_number": "LV-IT-0004",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 79,
+        "accession_number": "LV-IT-0005",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Data Communications and Networking",
+    "author": "Behrouz A. Forouzan",
+    "isbn": "978-0073376226",
+    "branch": "IT",
+    "category": "Computer Networks",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2012,
+    "description": "Detailed reference on physical signaling, switching, TCP/IP protocols, and network security.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 0,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-06, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 96,
+        "accession_number": "LV-IT-0022",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 97,
+        "accession_number": "LV-IT-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 98,
+        "accession_number": "LV-IT-0024",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-06",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Database System Concepts",
+    "author": "Abraham Silberschatz, Henry F. Korth, S. Sudarshan",
+    "isbn": "978-0078022159",
+    "branch": "IT",
+    "category": "Database Management Systems",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2019,
+    "description": "Authoritative coverage of relational algebra, SQL, normalization, indexing, and transaction processing.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-03, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 86,
+        "accession_number": "LV-IT-0012",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 87,
+        "accession_number": "LV-IT-0013",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 88,
+        "accession_number": "LV-IT-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 89,
+        "accession_number": "LV-IT-0015",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Operating System Concepts",
+    "author": "Abraham Silberschatz, Peter Baer Galvin, Greg Gagne",
+    "isbn": "978-1119800361",
+    "branch": "IT",
+    "category": "Operating Systems",
+    "publisher": "Wiley",
+    "publication_year": 2018,
+    "description": "Covers processes, threads, CPU scheduling, deadlocks, memory management, and file systems.",
+    "total_copies": 6,
+    "available_copies": 3,
+    "issued_copies": 2,
+    "reserved_copies": 1,
+    "shelf_location": "2nd Floor, Shelf S-02, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 80,
+        "accession_number": "LV-IT-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 81,
+        "accession_number": "LV-IT-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 82,
+        "accession_number": "LV-IT-0008",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 83,
+        "accession_number": "LV-IT-0009",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 84,
+        "accession_number": "LV-IT-0010",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 85,
+        "accession_number": "LV-IT-0011",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-02",
+        "rack_number": "R-02",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Software Engineering: A Practitioner's Approach",
+    "author": "Roger S. Pressman, Bruce R. Maxim",
+    "isbn": "978-1259872976",
+    "branch": "IT",
+    "category": "Software Engineering",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2019,
+    "description": "Covers agile development, requirements engineering, software architecture, testing, and quality assurance.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 2,
+    "reserved_copies": 0,
+    "shelf_location": "2nd Floor, Shelf S-05, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 92,
+        "accession_number": "LV-IT-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 93,
+        "accession_number": "LV-IT-0019",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 94,
+        "accession_number": "LV-IT-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 95,
+        "accession_number": "LV-IT-0021",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-04",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Web Technologies: A Computer Science Perspective",
+    "author": "Jeffrey C. Jackson",
+    "isbn": "978-0131856035",
+    "branch": "IT",
+    "category": "Web Technologies",
+    "publisher": "Pearson",
+    "publication_year": 2007,
+    "description": "Covers HTTP, HTML, CSS, client-side scripting, server-side web applications, and web security.",
+    "total_copies": 2,
+    "available_copies": 2,
+    "issued_copies": 0,
+    "reserved_copies": 0,
+    "shelf_location": "2nd Floor, Shelf S-04, Rack R-03",
+    "copies": [
+      {
+        "copy_id": 90,
+        "accession_number": "LV-IT-0016",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      },
+      {
+        "copy_id": 91,
+        "accession_number": "LV-IT-0017",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-03",
+        "floor": "2nd Floor",
+        "department": "Information Technology"
+      }
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Business Analytics",
+    "author": "U. Dinesh Kumar",
+    "isbn": "978-8126568772",
+    "branch": "MBA",
+    "category": "Business Analytics",
+    "publisher": "Wiley",
+    "publication_year": 2017,
+    "description": "Applies descriptive, predictive, and prescriptive analytics to business decision-making problems.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 0,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-05, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 137,
+        "accession_number": "LV-MBA-0017",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 138,
+        "accession_number": "LV-MBA-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 139,
+        "accession_number": "LV-MBA-0019",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 140,
+        "accession_number": "LV-MBA-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "title": "Financial Management: Theory & Practice",
+    "author": "Prasanna Chandra",
+    "isbn": "978-9353166526",
+    "branch": "MBA",
+    "category": "Finance",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2019,
+    "description": "Covers capital budgeting, cost of capital, working capital management, and corporate valuation.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-03, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 130,
+        "accession_number": "LV-MBA-0010",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 131,
+        "accession_number": "LV-MBA-0011",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 132,
+        "accession_number": "LV-MBA-0012",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 133,
+        "accession_number": "LV-MBA-0013",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Human Resource Management",
+    "author": "Gary Dessler",
+    "isbn": "978-0135172780",
+    "branch": "MBA",
+    "category": "Human Resources",
+    "publisher": "Pearson",
+    "publication_year": 2019,
+    "description": "Practical guide to recruitment, training, performance appraisal, compensation, and labor relations.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "3rd Floor, Shelf S-04, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 134,
+        "accession_number": "LV-MBA-0014",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 135,
+        "accession_number": "LV-MBA-0015",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 136,
+        "accession_number": "LV-MBA-0016",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Marketing Management",
+    "author": "Philip Kotler, Kevin Lane Keller",
+    "isbn": "978-0133856460",
+    "branch": "MBA",
+    "category": "Marketing",
+    "publisher": "Pearson",
+    "publication_year": 2016,
+    "description": "Global standard textbook on brand equity, consumer behavior, market segmentation, and digital marketing.",
+    "total_copies": 5,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "3rd Floor, Shelf S-02, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 125,
+        "accession_number": "LV-MBA-0005",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 126,
+        "accession_number": "LV-MBA-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 127,
+        "accession_number": "LV-MBA-0007",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 128,
+        "accession_number": "LV-MBA-0008",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 129,
+        "accession_number": "LV-MBA-0009",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Organizational Behavior",
+    "author": "Stephen P. Robbins, Timothy A. Judge",
+    "isbn": "978-0134729329",
+    "branch": "MBA",
+    "category": "Organizational Studies",
+    "publisher": "Pearson",
+    "publication_year": 2018,
+    "description": "Examines individual behavior, team dynamics, leadership, motivation, and organizational culture.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "3rd Floor, Shelf S-06, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 141,
+        "accession_number": "LV-MBA-0021",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 142,
+        "accession_number": "LV-MBA-0022",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 143,
+        "accession_number": "LV-MBA-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Principles of Management",
+    "author": "Harold Koontz, Heinz Weihrich",
+    "isbn": "978-0070700727",
+    "branch": "MBA",
+    "category": "Management",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2012,
+    "description": "Covers planning, organizing, staffing, leading, and controlling in modern global organizations.",
+    "total_copies": 4,
+    "available_copies": 3,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "3rd Floor, Shelf S-01, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 121,
+        "accession_number": "LV-MBA-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 122,
+        "accession_number": "LV-MBA-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 123,
+        "accession_number": "LV-MBA-0003",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      },
+      {
+        "copy_id": 124,
+        "accession_number": "LV-MBA-0004",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "3rd Floor",
+        "department": "Management Studies"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Engineering Thermodynamics",
+    "author": "P. K. Nag",
+    "isbn": "978-1259062568",
+    "branch": "MECH",
+    "category": "Thermodynamics",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2017,
+    "description": "Covers laws of thermodynamics, entropy, exergy, vapor power cycles, and gas mixtures.",
+    "total_copies": 6,
+    "available_copies": 4,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-01, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 25,
+        "accession_number": "LV-MECH-0001",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 26,
+        "accession_number": "LV-MECH-0002",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 27,
+        "accession_number": "LV-MECH-0003",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 28,
+        "accession_number": "LV-MECH-0004",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 29,
+        "accession_number": "LV-MECH-0005",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 30,
+        "accession_number": "LV-MECH-0006",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-01",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Fluid Mechanics and Hydraulic Machines",
+    "author": "R. K. Bansal",
+    "isbn": "978-8131808153",
+    "branch": "MECH",
+    "category": "Fluid Machinery",
+    "publisher": "Laxmi Publications",
+    "publication_year": 2018,
+    "description": "Explains fluid properties, kinematics, turbines, centrifugal pumps, and hydraulic systems.",
+    "total_copies": 5,
+    "available_copies": 4,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "1st Floor, Shelf S-05, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 42,
+        "accession_number": "LV-MECH-0018",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 43,
+        "accession_number": "LV-MECH-0019",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 44,
+        "accession_number": "LV-MECH-0020",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 45,
+        "accession_number": "LV-MECH-0021",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 46,
+        "accession_number": "LV-MECH-0022",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-05",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Heat and Mass Transfer",
+    "author": "Yunus A. Cengel, Afshin J. Ghajar",
+    "isbn": "978-0073398181",
+    "branch": "MECH",
+    "category": "Thermal Engineering",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2020,
+    "description": "Covers conduction, convection, radiation, heat exchangers, and mass transfer fundamentals.",
+    "total_copies": 3,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 0,
+    "shelf_location": "1st Floor, Shelf S-06, Rack R-02",
+    "copies": [
+      {
+        "copy_id": 47,
+        "accession_number": "LV-MECH-0023",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 48,
+        "accession_number": "LV-MECH-0024",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 49,
+        "accession_number": "LV-MECH-0025",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-06",
+        "rack_number": "R-02",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Manufacturing Technology: Foundry, Forming and Welding",
+    "author": "P. N. Rao",
+    "isbn": "978-9353160500",
+    "branch": "MECH",
+    "category": "Manufacturing",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2018,
+    "description": "Detailed coverage of casting processes, metal forming, sheet metal operations, and welding techniques.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-02, Rack R-04",
+    "copies": [
+      {
+        "copy_id": 31,
+        "accession_number": "LV-MECH-0007",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 32,
+        "accession_number": "LV-MECH-0008",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 33,
+        "accession_number": "LV-MECH-0009",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 34,
+        "accession_number": "LV-MECH-0010",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-02",
+        "rack_number": "R-04",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Shigley's Mechanical Engineering Design",
+    "author": "Richard G. Budynas, J. Keith Nisbett",
+    "isbn": "978-0073398204",
+    "branch": "MECH",
+    "category": "Machine Design",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2020,
+    "description": "Industry-standard reference for failure theories, fatigue, shafts, fasteners, springs, and gear design.",
+    "total_copies": 3,
+    "available_copies": 1,
+    "issued_copies": 1,
+    "reserved_copies": 1,
+    "shelf_location": "1st Floor, Shelf S-04, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 39,
+        "accession_number": "LV-MECH-0015",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 40,
+        "accession_number": "LV-MECH-0016",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 41,
+        "accession_number": "LV-MECH-0017",
+        "availability_status": "RESERVED",
+        "shelf_number": "S-04",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Theory of Machines",
+    "author": "S. S. Rattan",
+    "isbn": "978-9353166281",
+    "branch": "MECH",
+    "category": "Kinematics & Dynamics",
+    "publisher": "McGraw-Hill",
+    "publication_year": 2019,
+    "description": "Covers planar mechanisms, velocity and acceleration analysis, gears, cams, flywheels, and vibrations.",
+    "total_copies": 4,
+    "available_copies": 2,
+    "issued_copies": 2,
+    "reserved_copies": 0,
+    "shelf_location": "1st Floor, Shelf S-03, Rack R-01",
+    "copies": [
+      {
+        "copy_id": 35,
+        "accession_number": "LV-MECH-0011",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 36,
+        "accession_number": "LV-MECH-0012",
+        "availability_status": "AVAILABLE",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 37,
+        "accession_number": "LV-MECH-0013",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      },
+      {
+        "copy_id": 38,
+        "accession_number": "LV-MECH-0014",
+        "availability_status": "ISSUED",
+        "shelf_number": "S-03",
+        "rack_number": "R-01",
+        "floor": "1st Floor",
+        "department": "Mechanical Engineering"
+      }
+    ]
+  }
+]
